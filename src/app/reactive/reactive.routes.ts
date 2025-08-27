@@ -5,7 +5,7 @@ import { DynamicPageComponent } from "./pages/dynamic-page/dynamic-page.componen
 import { SwitchesPageComponent } from "./pages/switches-page/switches-page.component";
 
 
-export const authRoutes: Routes = [
+export const reactivesRoutes: Routes = [
   {
     path: '',
     children: [
